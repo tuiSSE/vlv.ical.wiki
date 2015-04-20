@@ -43,11 +43,11 @@
 
 ## Aufbau einer Veranstaltung:
 1.	Nummern-ID der Veranstaltung
-   a.	Name der Veranstaltung inklusive Referenzlink
-   b.	Name des Professors
-   c.	`<thread>` Prüfkopf
-   d.	`<tbody>` Vorlesungsdaten oder Übung // Struktur beider Veranstaltungen gleich
-      i.	Wochentag
-      ii.	Kalenderwoche
-      iii.	Ort
-      iv.	Seminargruppen
+   1.	Name der Veranstaltung inklusive Referenzlink
+   2.	Name des Professors
+   3.	`<thread>` Prüfkopf
+   4.	`<tbody>` Vorlesungsdaten oder Übung // Struktur beider Veranstaltungen gleich
+      1.	Wochentag
+      2.	Kalenderwoche
+      3.	Ort
+      4.	Seminargruppen
