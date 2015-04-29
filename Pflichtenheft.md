@@ -27,6 +27,8 @@ VLVical ist eine Erweiterung für den Google Chrome, die das Vorlesungsverzeichn
 - Modifizierung der Website zur besseren Lesbarkeit/Bedienung
 - Export zu Online-Diensten
 
+### Abgrenzungskriterien
+
 ## Produkt-Einsatz
 ### Anwendungsbereiche
 Diese Browser-Erweiterung soll es Studierenden erleichtern, ihre Veranstaltungen in ihre elektronischen Kalender zu übernehmen, indem es diese Arbeit automatisiert vornimmt und somit Fehler bei der Übertragung minimiert.
