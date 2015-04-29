@@ -24,4 +24,4 @@
 ## Produkt-Umgebung
 ### Anwendungsbereiche
 ### Zielgruppen
-Da das Tool für das Vorlesungsverzeichnisses der TU Ilmenau programmiert wird, richtet sich dieses Tool an alle Studenten der TU Ilmenau, die kompatible Browser nutzen.
+Da das Tool für das Vorlesungsverzeichnisses der TU Ilmenau programmiert wird, richtet sich dieses Tool an alle Studierenden der TU Ilmenau, die kompatible Browser nutzen.
