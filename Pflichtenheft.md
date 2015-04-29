@@ -1,5 +1,5 @@
 ## Einleitung
-{Name} ist eine Erweiterung für den Google Chrome, die das Vorlesungsverzeichnis der TU-Ilmenau um weitere funktionale und nicht-funktionale Funktionen erweitern soll. Dies beinhaltet den Export von Veranstaltungen als vCalendar Datei (*.ics), sowie die Modifizierung der Website mit Ziel die Usability zu verbessern.
+VLVical ist eine Erweiterung für den Google Chrome, die das Vorlesungsverzeichnis der TU-Ilmenau um weitere funktionale und nicht-funktionale Funktionen erweitern soll. Dies beinhaltet den Export von Veranstaltungen als vCalendar Datei (*.ics), sowie die Modifizierung der Website mit Ziel die Usability zu verbessern.
 
 ## Zielbestimmung
 ### Musskriterien
