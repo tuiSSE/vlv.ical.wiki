@@ -5,11 +5,11 @@ VLVical ist eine Erweiterung für den Google Chrome, die das Vorlesungsverzeichn
 ### Musskriterien
 #### Kernfunktionalität
 - Browser-Erweiterung für Google Chrome (Desktop)
+- Auslesen der Veranstaltungsdaten: Veranstaltungsname, Lesende(r), Uhrzeit, Zeitraum, Ort
 - Download einer vCalender formatierten Datei (*.ics) mit ...
 	- ausgewählten Veranstaltungen (Warenkorbprinzip)
 	- allen verfügbaren Veranstaltungen
-- Auslesen der Daten: Veranstaltungsname, Lesende(r), Uhrzeit, Zeitraum, Ort
-- getrennte Kalender für Vorlesungen und Übungen
+- getrennte Kalender für Vorlesungen und Übungen (Einstellungsoption)
 
 #### Grafische Oberfläche
 - Einstellungsmenü
@@ -18,6 +18,7 @@ VLVical ist eine Erweiterung für den Google Chrome, die das Vorlesungsverzeichn
 - Modifizierung des Webcontents
 	- Download Buttons einfügen
 	- Möglichkeit des Auswählens von Veranstaltungen (über Button o.ä.)
+        - Vergrößerung der Anzeigefläche der Veranstaltungsinformationen
 
 ### Wunschkriterien
 - Erweiterung für weitere (Desktop-) Browser portieren
