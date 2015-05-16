@@ -4,4 +4,14 @@ Wir benötigen eine persistente Speicherung der Elemente, um ein Warenkorbprinzi
 # Wie?
 HTML5 bietet eine einfache Möglichkeit der Speicherung über `localStorage`. Daten können hier in Form von JSON abgespeichert und nach beliebiger Zeit wieder geladen werden.
 
-Objekte können hierdurch aber nicht persistent gespeichert werden. Dies müssen wir so realisieren, dass wir nur die Objektreferenz abspeichern. Diese Referenz kann zu einem beliebigen Zeitpunkt abgerufen werden und damit auf das eigentliche Objekt geschlossen werden. In Folge kann wieder mit diesem Element gearbeitet werden.
+Objekte können hierdurch aber nicht persistent gespeichert werden. Dies müssen wir so realisieren, dass wir nur die Objektreferenz abspeichern. Dies kann z.B. so aussehen:
+
+``` JSON
+{
+
+"testElement" : ["body", "div#page_margins", "div#page", "div#main", "div#col3", "div#col3_content", "div#col3_innen", "div#colNormal", "div#c13", "div#rechtespalte2", "input#persistentStorageTest"]
+
+}
+```
+
+Diese Referenz kann zu einem beliebigen Zeitpunkt abgerufen werden und damit auf das eigentliche Objekt geschlossen werden. In Folge kann wieder mit diesem Element gearbeitet werden.
