@@ -14,4 +14,6 @@ Objekte können hierdurch aber nicht persistent gespeichert werden. Dies müssen
 }
 ```
 
+Die einzelnen Elemente des Arrays stellen die Elemente dar, denen man folgen muss um zum gewünschten Element zu gelangen. 
+
 Diese Referenz kann zu einem beliebigen Zeitpunkt abgerufen werden und damit auf das eigentliche Objekt geschlossen werden. In Folge kann wieder mit diesem Element gearbeitet werden.
